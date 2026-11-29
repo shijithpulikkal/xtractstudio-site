@@ -184,6 +184,7 @@ p { margin: 0 0 1em; }
 .anim-embed { margin: 2rem 0 0; }
 .anim-frame { position: relative; aspect-ratio: 16 / 9; min-height: 460px; max-width: 100%; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--mist); background: #fff; }
 .anim-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.anim-frame--fit { aspect-ratio: auto; min-height: 0; height: 780px; }
 .anim-embed figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; margin-top: .8rem; }
 .anim-embed .t { font-weight: 600; }
 .anim-embed .c { color: var(--slate); font-size: var(--step--1); }

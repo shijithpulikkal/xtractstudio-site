@@ -420,3 +420,25 @@
     }
   }, true);
 })();
+
+/* Same-origin animated embeds grow to their content height (no inner scrollbar) */
+(function () {
+  document.querySelectorAll(".anim-frame--fit iframe").forEach(function (f) {
+    var box = f.parentNode;
+    function fit() {
+      try {
+        var d = f.contentDocument;
+        if (!d || !d.body) return;
+        var h = Math.ceil(d.body.getBoundingClientRect().height);
+        if (h > 0) box.style.height = (h + box.offsetHeight - box.clientHeight) + "px";
+      } catch (e) {}
+    }
+    f.addEventListener("load", function () {
+      fit();
+      try {
+        if (window.ResizeObserver) new ResizeObserver(fit).observe(f.contentDocument.body);
+      } catch (e) {}
+    });
+    window.addEventListener("resize", fit);
+  });
+})();
