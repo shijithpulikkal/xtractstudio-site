@@ -250,6 +250,13 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 680px) { .agency-offers { grid-template-columns: 1fr; } .agency-offers li { padding: 1.25rem; } }
 @media (max-width: 420px) { .agency-trust { grid-template-columns: 1fr; } }
 @media (min-width: 1024px) { .agency-offers { grid-template-columns: repeat(3, 1fr); } }
+/* Agency strip under the home hero */
+.agency-strip { background: var(--paper); border-bottom: 1px solid var(--mist); }
+.agency-strip-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-top: 1.4rem; padding-bottom: 1.4rem; }
+.agency-strip p { margin: 0; max-width: 46em; color: var(--slate); }
+.agency-strip p b { color: var(--ink); }
+.agency-strip-tag { display: inline-block; margin-right: .4rem; padding: .15rem .6rem; border-radius: 999px; background: var(--ink); color: var(--gold); font-size: var(--step--1); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; vertical-align: .1em; }
+.agency-strip-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
 /* How it works + ownership (Services page) */
 .how-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 0; padding: 0; list-style: none; counter-reset: step; }
 .how-steps li { counter-increment: step; padding: 1.75rem 1.5rem 1.5rem; background: var(--paper); border: 1px solid var(--mist); border-radius: var(--radius-lg); }
