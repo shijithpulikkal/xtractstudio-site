@@ -249,6 +249,20 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 900px) { .agency-trust { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 680px) { .agency-offers { grid-template-columns: 1fr; } .agency-offers li { padding: 1.25rem; } }
 @media (max-width: 420px) { .agency-trust { grid-template-columns: 1fr; } }
+@media (min-width: 1024px) { .agency-offers { grid-template-columns: repeat(3, 1fr); } }
+/* How it works + ownership (Services page) */
+.how-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.how-steps li { counter-increment: step; padding: 1.75rem 1.5rem 1.5rem; background: var(--paper); border: 1px solid var(--mist); border-radius: var(--radius-lg); }
+.how-steps li::before { content: counter(step, decimal-leading-zero); display: block; font-weight: 800; font-size: var(--step-2); color: var(--gold-deep); line-height: 1; margin-bottom: .9rem; }
+.how-steps h3 { margin-bottom: .45rem; }
+.how-steps p { color: var(--slate); margin: 0; }
+.how-price { margin: 1.75rem 0 0; padding: 1rem 1.25rem; border-left: 3px solid var(--gold); background: var(--paper); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; max-width: 52em; }
+.own { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.own h3 { font-size: var(--step-1); margin-bottom: 1rem; }
+.own ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
+.own li { color: var(--slate); padding-top: 1rem; border-top: 2px solid var(--ink); }
+.own li b { display: block; color: var(--ink); margin-bottom: .35rem; }
+@media (max-width: 860px) { .how-steps, .own ul { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .services { grid-template-columns: 1fr; } }
 
 /* ---------- Blog ---------- */
