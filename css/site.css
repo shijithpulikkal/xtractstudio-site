@@ -352,7 +352,8 @@ body.modal-open { overflow: hidden; }
 .repos li { background: var(--paper); border: 1px solid var(--mist); border-radius: var(--radius-lg); padding: 1.75rem; display: flex; flex-direction: column; }
 .repos h3 { margin-bottom: .5rem; }
 .repos p { color: var(--slate); flex: 1; }
-@media (max-width: 860px) { .repos { grid-template-columns: 1fr; } }
+.repos-2 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 860px) { .repos, .repos-2 { grid-template-columns: 1fr; } }
 
 .faq { max-width: 52em; }
 .faq details { border-top: 1px solid var(--mist); }
