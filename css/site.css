@@ -109,6 +109,7 @@ p { margin: 0 0 1em; }
 .hero-inner { position: relative; z-index: 2; }
 .hero h1 { max-width: 12em; }
 .hero .lede { color: #c9d3e1; margin-top: 1.75rem; max-width: 34em; }
+.hero-who { margin-top: 1rem; max-width: 40em; padding-left: .85rem; border-left: 3px solid var(--gold); color: #9fb0c6; font-size: var(--step--1); line-height: 1.55; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 2.25rem; }
 .hero-plot { position: relative; margin-top: clamp(5rem, 7vw, 5.5rem); }
 .hero-chart { position: relative; z-index: 1; display: block; width: 100%; height: clamp(150px, 22vw, 260px); }
